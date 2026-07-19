@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/jerry/DevEco_create/ZhiXin_txt/signing/zhixinreader.p12",
+          "storePassword": "00000030A6B5A7E5D4A067A157BB7F081E0E803EC601555A234FDDE10603E07C7F67750641A2F58E56B3A6C628FB2D9A54328195246355F7CA8F59DFA60F6E6E",
+          "keyAlias": "zhixin",
+          "keyPassword": "00000030BB4944E8F9B838390447903698B513B0A45A8A20F22304756E6CC55F3830D99DA860D85B0C99E2B522D2E17BCD80A978C2F8924D628066B2C322C164",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/jerry/DevEco_create/ZhiXin_txt/signing/zhixin_readerRelease.p7b",
+          "certpath": "/Users/jerry/DevEco_create/ZhiXin_txt/signing/zhixin_reader.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.1.0(23)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

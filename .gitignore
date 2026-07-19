@@ -1,0 +1,21 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+.DS_Store
+.deveco/
+.trae/
+
+# 签名证书和密钥 - 不要上传
+/signing/
+
+# 缓存文件
+/.cache/
